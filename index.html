@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicaciones Web - Presentación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Header -->
+        <header class="nav-header">
+            <div class="nav-controls">
+                <button id="prevBtn" class="nav-btn">←</button>
+                <div class="slide-counter">
+                    <span id="currentSlide">1</span> / <span id="totalSlides">10</span>
+                </div>
+                <button id="nextBtn" class="nav-btn">→</button>
+            </div>
+            <div class="slide-indicators">
+                <button class="indicator active" data-slide="0">1</button>
+                <button class="indicator" data-slide="1">2</button>
+                <button class="indicator" data-slide="2">3</button>
+                <button class="indicator" data-slide="3">4</button>
+                <button class="indicator" data-slide="4">5</button>
+                <button class="indicator" data-slide="5">6</button>
+                <button class="indicator" data-slide="6">7</button>
+                <button class="indicator" data-slide="7">8</button>
+                <button class="indicator" data-slide="8">9</button>
+                <button class="indicator" data-slide="9">10</button>
+            </div>
+        </header>
+
+        <!-- Slides Container -->
+        <main class="slides-wrapper">
+            <!-- Slide 1: Título -->
+            <section class="slide active" data-slide="0">
+                <div class="slide-content title-slide">
+                    <h1 class="main-title">APLICACIONES WEB</h1>
+                    <h2 class="subtitle">Grado Medio - Sistemas Microinformáticos y Redes</h2>
+                    <div class="course-info">
+                        <p class="course-year">Curso 2025/2026</p>
+                        <p class="institution">IES Ana Luisa Benítez</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 2: Identificación del Módulo -->
+            <section class="slide" data-slide="1">
+                <div class="slide-content">
+                    <h1 class="slide-title">IDENTIFICACIÓN DEL MÓDULO</h1>
+                    <div class="module-info">
+                        <div class="info-item">
+                            <span class="label">Código:</span>
+                            <span class="value">0228</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Nombre:</span>
+                            <span class="value">Aplicaciones Web (APW)</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Duración:</span>
+                            <span class="value">105 horas anuales (5 horas semanales, 21 semanas)</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Curso:</span>
+                            <span class="value">2º curso</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 3: Competencia General -->
+            <section class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h1 class="slide-title">COMPETENCIA GENERAL DEL CICLO</h1>
+                    <div class="competency-content">
+                        <ul class="competency-list">
+                            <li>Instalar, configurar y mantener sistemas microinformáticos</li>
+                            <li>Redes locales en pequeños entornos</li>
+                            <li>Asegurar funcionalidad aplicando protocolos de calidad, seguridad y respeto al medio ambiente</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 4: Resultados de Aprendizaje -->
+            <section class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h1 class="slide-title">RESULTADOS DE APRENDIZAJE</h1>
+                    <div class="ra-content">
+                        <div class="ra-item">
+                            <div class="ra-header">
+                                <span class="ra-code">RA1</span>
+                                <span class="ra-percentage">15%</span>
+                            </div>
+                            <p class="ra-description">Instala gestores de contenidos</p>
+                        </div>
+                        <div class="ra-item">
+                            <div class="ra-header">
+                                <span class="ra-code">RA2</span>
+                                <span class="ra-percentage">15%</span>
+                            </div>
+                            <p class="ra-description">Instala sistemas de gestión de aprendizaje a distancia</p>
+                        </div>
+                        <div class="ra-item">
+                            <div class="ra-header">
+                                <span class="ra-code">RA3</span>
+                                <span class="ra-percentage">20%</span>
+                            </div>
+                            <p class="ra-description">Instala servicios de gestión de archivos web</p>
+                        </div>
+                        <div class="ra-item">
+                            <div class="ra-header">
+                                <span class="ra-code">RA4</span>
+                                <span class="ra-percentage">20%</span>
+                            </div>
+                            <p class="ra-description">Instala aplicaciones de ofimática web</p>
+                        </div>
+                        <div class="ra-item">
+                            <div class="ra-header">
+                                <span class="ra-code">RA5</span>
+                                <span class="ra-percentage">30%</span>
+                            </div>
+                            <p class="ra-description">Instala aplicaciones web de escritorio</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 5: Unidades de Trabajo -->
+            <section class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h1 class="slide-title">UNIDADES DE TRABAJO - TEMPORALIZACIÓN</h1>
+                    <div class="ut-content">
+                        <div class="evaluation-block">
+                            <h3 class="eval-title">Primera Evaluación</h3>
+                            <div class="ut-item">
+                                <span class="ut-code">UT01:</span>
+                                <span class="ut-name">Introducción a aplicaciones web y lenguaje de marcas</span>
+                                <span class="ut-hours">(30h) - RA4</span>
+                            </div>
+                            <div class="ut-item">
+                                <span class="ut-code">UT02:</span>
+                                <span class="ut-name">Hojas de estilo</span>
+                                <span class="ut-hours">(30h) - RA3</span>
+                            </div>
+                        </div>
+                        <div class="evaluation-block">
+                            <h3 class="eval-title">Segunda Evaluación</h3>
+                            <div class="ut-item">
+                                <span class="ut-code">UT03:</span>
+                                <span class="ut-name">Instalación y manejo de gestores de contenido</span>
+                                <span class="ut-hours">(10h) - RA1</span>
+                            </div>
+                            <div class="ut-item">
+                                <span class="ut-code">UT04:</span>
+                                <span class="ut-name">Instalación y manejo de sistemas de gestión de aprendizaje a distancia</span>
+                                <span class="ut-hours">(10h) - RA2</span>
+                            </div>
+                            <div class="ut-item">
+                                <span class="ut-code">UT05:</span>
+                                <span class="ut-name">Configuración de otras aplicaciones</span>
+                                <span class="ut-hours">(25h) - RA5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Contenidos Principales -->
+            <section class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h1 class="slide-title">CONTENIDOS PRINCIPALES</h1>
+                    <div class="content-grid">
+                        <ul class="content-list">
+                            <li>Gestores de contenidos (WordPress, Joomla)</li>
+                            <li>Sistemas de aprendizaje a distancia (Moodle)</li>
+                            <li>Gestión de archivos web</li>
+                            <li>Ofimática web (Google Docs, almacenamiento en la nube)</li>
+                            <li>Aplicaciones web de escritorio</li>
+                            <li>HTML, CSS, JavaScript básico</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: Metodología -->
+            <section class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h1 class="slide-title">METODOLOGÍA</h1>
+                    <div class="methodology-content">
+                        <ul class="methodology-list">
+                            <li>Aprendizaje constructivista y significativo</li>
+                            <li>Uso de nuevas tecnologías</li>
+                            <li>Trabajo individual y colaborativo</li>
+                            <li>Plataforma Moodle (Campus Enseñanzas Profesionales)</li>
+                            <li>Estrategias expositivas y de investigación</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 8: Evaluación -->
+            <section class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h1 class="slide-title">EVALUACIÓN</h1>
+                    <div class="evaluation-content">
+                        <ul class="evaluation-list">
+                            <li>Evaluación continua (inicial, formativa, final)</li>
+                            <li>Instrumentos: observación directa, rúbricas, listas de control</li>
+                            <li>Calificación: 0-10 puntos (mínimo 5 para aprobar)</li>
+                            <li>Recuperación disponible</li>
+                            <li>Todas las actividades deben superarse</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 9: Recursos y Herramientas -->
+            <section class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h1 class="slide-title">RECURSOS Y HERRAMIENTAS</h1>
+                    <div class="resources-content">
+                        <div class="resource-category">
+                            <h3>Software</h3>
+                            <p>Windows 10/Ubuntu, LibreOffice, VirtualBox, WordPress, Moodle, Visual Studio Code</p>
+                        </div>
+                        <div class="resource-category">
+                            <h3>Hardware</h3>
+                            <p>Ordenadores conectados en red, videoproyector, pizarra</p>
+                        </div>
+                        <div class="resource-category">
+                            <h3>Plataformas</h3>
+                            <p>XAMPP/LAMP, Campus Moodle</p>
+                        </div>
+                        <div class="resource-category">
+                            <h3>Herramientas adicionales</h3>
+                            <p>Herramientas de videoconferencia</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 10: Actividades Complementarias -->
+            <section class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h1 class="slide-title">ACTIVIDADES COMPLEMENTARIAS</h1>
+                    <div class="activities-content">
+                        <ul class="activities-list">
+                            <li>Excursión convivencia</li>
+                            <li>Visita a Centros de Proceso de Datos</li>
+                            <li>Encuentro alumnado-empresas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
